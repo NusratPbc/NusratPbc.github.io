@@ -27,16 +27,17 @@
     nav { background: #0d47a1; padding: 10px; text-align: center; }
     nav a { color: #fff; text-decoration: none; margin: 0 12px; font-weight: bold; font-size: 14px; }
     nav a:hover { text-decoration: underline; }
-    .container { max-width: 850px; margin: 25px auto; padding: 0 15px; }
-    .post-card { background: #fff; margin-bottom: 25px; border-radius: 10px; box-shadow: 0 3px 10px rgba(0,0,0,0.08); overflow: hidden; }
-    .post-thumb { width: 100%; height: auto; max-height: 440px; object-fit: cover; display: block; border-bottom: 1px solid #eee; }
-    .post-content { padding: 20px 22px; }
-    .post-content h2 { margin-top: 0; margin-bottom: 10px; font-size: 21px; line-height: 1.35; }
+    .container { max-width: 1120px; margin: 25px auto; padding: 0 15px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    @media (max-width: 768px) { .container { grid-template-columns: 1fr; } }
+    .post-card { background: #fff; border-radius: 10px; box-shadow: 0 3px 10px rgba(0,0,0,0.08); overflow: hidden; display: flex; flex-direction: column; }
+    .post-thumb { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; border-bottom: 1px solid #eee; }
+    .post-content { padding: 20px 22px; display: flex; flex-direction: column; flex-grow: 1; }
+    .post-content h2 { margin-top: 0; margin-bottom: 10px; font-size: 20px; line-height: 1.35; }
     .post-content h2 a { color: #0d47a1; text-decoration: none; }
     .post-content h2 a:hover { text-decoration: underline; }
     .meta { font-size: 13px; color: #666; margin-bottom: 8px; }
-    .post-content p { margin-top: 0; margin-bottom: 16px; color: #333; font-size: 15.5px; }
-    .read-btn { display: inline-block; background: #0d47a1; color: #fff; padding: 8px 15px; text-decoration: none; border-radius: 4px; font-size: 14px; font-weight: bold; }
+    .post-content p { margin-top: 0; margin-bottom: 16px; color: #333; font-size: 15px; flex-grow: 1; }
+    .read-btn { align-self: flex-start; background: #0d47a1; color: #fff; padding: 8px 15px; text-decoration: none; border-radius: 4px; font-size: 14px; font-weight: bold; }
     .read-btn:hover { background: #08306b; }
     footer { background: #101820; color: #aaa; text-align: center; padding: 20px; margin-top: 40px; font-size: 14px; }
   </style>
