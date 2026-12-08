@@ -28,12 +28,16 @@
     nav a { color: #fff; text-decoration: none; margin: 0 12px; font-weight: bold; font-size: 14px; }
     nav a:hover { text-decoration: underline; }
     .container { max-width: 850px; margin: 25px auto; padding: 0 15px; }
-    .post-card { background: #fff; padding: 20px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
-    .post-card h2 { margin-top: 0; font-size: 21px; }
-    .post-card h2 a { color: #0d47a1; text-decoration: none; }
-    .post-card h2 a:hover { text-decoration: underline; }
-    .meta { font-size: 13px; color: #666; margin-bottom: 10px; }
+    .post-card { background: #fff; margin-bottom: 25px; border-radius: 10px; box-shadow: 0 3px 10px rgba(0,0,0,0.08); overflow: hidden; }
+    .post-thumb { width: 100%; height: auto; max-height: 440px; object-fit: cover; display: block; border-bottom: 1px solid #eee; }
+    .post-content { padding: 20px 22px; }
+    .post-content h2 { margin-top: 0; margin-bottom: 10px; font-size: 21px; line-height: 1.35; }
+    .post-content h2 a { color: #0d47a1; text-decoration: none; }
+    .post-content h2 a:hover { text-decoration: underline; }
+    .meta { font-size: 13px; color: #666; margin-bottom: 8px; }
+    .post-content p { margin-top: 0; margin-bottom: 16px; color: #333; font-size: 15.5px; }
     .read-btn { display: inline-block; background: #0d47a1; color: #fff; padding: 8px 15px; text-decoration: none; border-radius: 4px; font-size: 14px; font-weight: bold; }
+    .read-btn:hover { background: #08306b; }
     footer { background: #101820; color: #aaa; text-align: center; padding: 20px; margin-top: 40px; font-size: 14px; }
   </style>
 </head>
@@ -50,22 +54,39 @@
 
   <div class="container">
     <div class="post-card">
-      <div class="meta">December 8, 2026 | Category: Football &amp; Champions League</div>
-      <h2><a href="champions-league-matchday-6-preview.html">Champions League Matchday 6 Preview: Can Arsenal Stop Real Madrid While Barcelona Host Man City?</a></h2>
-      <p>Across Tuesday and Wednesday nights, Matchday 6 of the 2026–27 UEFA Champions League throws four title favorites straight into the fire. Read our tactical preview, lineups, and predictions.</p>
-      <a class="read-btn" href="champions-league-matchday-6-preview.html">Read Full Preview →</a>
+      <a href="champions-league-matchday-6-preview.html">
+        <img class="post-thumb" src="champions-league-matchday-6-preview.jpg" alt="Champions League Matchday 6 Preview Barcelona vs Man City and Arsenal vs Real Madrid">
+      </a>
+      <div class="post-content">
+        <div class="meta">December 8, 2026 | Category: Football &amp; Champions League</div>
+        <h2><a href="champions-league-matchday-6-preview.html">Champions League Matchday 6 Preview: Can Arsenal Stop Real Madrid While Barcelona Host Man City?</a></h2>
+        <p>Across Tuesday and Wednesday nights, Matchday 6 of the 2026–27 UEFA Champions League throws four title favorites straight into the fire. Read our tactical preview, lineups, and predictions.</p>
+        <a class="read-btn" href="champions-league-matchday-6-preview.html">Read Full Preview →</a>
+      </div>
     </div>
+
     <div class="post-card">
-      <div class="meta">December 8, 2026 | Category: Cricket &amp; Match Analysis</div>
-      <h2><a href="south-africa-vs-bangladesh-3rd-odi-analysis.html">South Africa vs Bangladesh 3rd ODI Tactical Breakdown: How Mohammad Naim’s Century Still Couldn’t Stop a 3-0 Whitewash</a></h2>
-      <p>Bangladesh posted 271/9 behind Mohammad Naim’s gritty century and reduced South Africa to 40/3, yet still fell short by 3 wickets. Dissecting the turning points of a heartbreaking defeat at Newlands.</p>
-      <a class="read-btn" href="south-africa-vs-bangladesh-3rd-odi-analysis.html">Read Full Analysis →</a>
+      <a href="south-africa-vs-bangladesh-3rd-odi-analysis.html">
+        <img class="post-thumb" src="sa-vs-ban-3rd-odi-analysis.jpg" alt="South Africa vs Bangladesh 3rd ODI Tactical Breakdown">
+      </a>
+      <div class="post-content">
+        <div class="meta">December 8, 2026 | Category: Cricket &amp; Match Analysis</div>
+        <h2><a href="south-africa-vs-bangladesh-3rd-odi-analysis.html">South Africa vs Bangladesh 3rd ODI Tactical Breakdown: How Mohammad Naim’s Century Still Couldn’t Stop a 3-0 Whitewash</a></h2>
+        <p>Bangladesh posted 271/9 behind Mohammad Naim’s gritty century and reduced South Africa to 40/3, yet still fell short by 3 wickets. Dissecting the turning points of a heartbreaking defeat at Newlands.</p>
+        <a class="read-btn" href="south-africa-vs-bangladesh-3rd-odi-analysis.html">Read Full Analysis →</a>
+      </div>
     </div>
+
     <div class="post-card">
-      <div class="meta">December 7, 2026 | Category: Cricket &amp; Match Preview</div>
-      <h2><a href="south-africa-vs-bangladesh-3rd-odi-preview.html">South Africa vs Bangladesh 3rd ODI Preview: Can Litton Das’s Tigers Stop a Clean Sweep at Fortress Newlands?</a></h2>
-      <p>Two matches down, two clinical beatings handed out, and South Africa already have the series trophy locked in the cabinet. Read our tactical preview, predicted XIs, and prediction for the 3rd ODI.</p>
-      <a class="read-btn" href="south-africa-vs-bangladesh-3rd-odi-preview.html">Read Full Preview →</a>
+      <a href="south-africa-vs-bangladesh-3rd-odi-preview.html">
+        <img class="post-thumb" src="sa-vs-ban-3rd-odi.jpg" alt="South Africa vs Bangladesh 3rd ODI Preview at Newlands">
+      </a>
+      <div class="post-content">
+        <div class="meta">December 7, 2026 | Category: Cricket &amp; Match Preview</div>
+        <h2><a href="south-africa-vs-bangladesh-3rd-odi-preview.html">South Africa vs Bangladesh 3rd ODI Preview: Can Litton Das’s Tigers Stop a Clean Sweep at Fortress Newlands?</a></h2>
+        <p>Two matches down, two clinical beatings handed out, and South Africa already have the series trophy locked in the cabinet. Read our tactical preview, predicted XIs, and prediction for the 3rd ODI.</p>
+        <a class="read-btn" href="south-africa-vs-bangladesh-3rd-odi-preview.html">Read Full Preview →</a>
+      </div>
     </div>
   </div>
 
